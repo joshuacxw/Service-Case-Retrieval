@@ -1,0 +1,552 @@
+[
+ {
+  "id": 0,
+  "instrument": "CAPILLARYS 3 TERA",
+  "symptom": "temperature alarm",
+  "root_cause": "peltier failure",
+  "part_required": "peltier module",
+  "days_since_pm": 51,
+  "parts_changed_last_pm": [
+   "six-way valve"
+  ]
+ },
+ {
+  "id": 1,
+  "instrument": "MINICAP",
+  "symptom": "capillary pressure drift",
+  "root_cause": "capillary blockage",
+  "part_required": "capillary",
+  "days_since_pm": 13,
+  "parts_changed_last_pm": [
+   "capillary"
+  ]
+ },
+ {
+  "id": 2,
+  "instrument": "MINICAP",
+  "symptom": "liquid detection fault anolyte tank",
+  "root_cause": "six-way valve misadjusted after PM",
+  "part_required": "six-way valve",
+  "days_since_pm": 28,
+  "parts_changed_last_pm": [
+   "six-way valve"
+  ]
+ },
+ {
+  "id": 3,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "capillary pressure drift",
+  "root_cause": "capillary blockage",
+  "part_required": "capillary",
+  "days_since_pm": 54,
+  "parts_changed_last_pm": [
+   "six-way valve"
+  ]
+ },
+ {
+  "id": 4,
+  "instrument": "CAPILLARYS 3 TERA",
+  "symptom": "HbA1c QC out of range",
+  "root_cause": "reagent degradation",
+  "part_required": "reagent kit",
+  "days_since_pm": 71,
+  "parts_changed_last_pm": [
+   "tubing set"
+  ]
+ },
+ {
+  "id": 5,
+  "instrument": "MINICAP",
+  "symptom": "liquid detection fault anolyte tank",
+  "root_cause": "six-way valve misadjusted after PM",
+  "part_required": "six-way valve",
+  "days_since_pm": 16,
+  "parts_changed_last_pm": [
+   "pump seal"
+  ]
+ },
+ {
+  "id": 6,
+  "instrument": "MINICAP",
+  "symptom": "liquid detection fault anolyte tank",
+  "root_cause": "six-way valve misadjusted after PM",
+  "part_required": "six-way valve",
+  "days_since_pm": 75,
+  "parts_changed_last_pm": [
+   "tubing set"
+  ]
+ },
+ {
+  "id": 7,
+  "instrument": "CAPILLARYS 3 TERA",
+  "symptom": "liquid detection fault anolyte tank",
+  "root_cause": "six-way valve misadjusted after PM",
+  "part_required": "six-way valve",
+  "days_since_pm": 6,
+  "parts_changed_last_pm": [
+   "pump seal"
+  ]
+ },
+ {
+  "id": 8,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "sample probe crash",
+  "root_cause": "probe bend",
+  "part_required": "sample probe",
+  "days_since_pm": 19,
+  "parts_changed_last_pm": [
+   "six-way valve"
+  ]
+ },
+ {
+  "id": 9,
+  "instrument": "MINICAP",
+  "symptom": "sample probe crash",
+  "root_cause": "probe bend",
+  "part_required": "sample probe",
+  "days_since_pm": 88,
+  "parts_changed_last_pm": [
+   "pump seal"
+  ]
+ },
+ {
+  "id": 10,
+  "instrument": "MINICAP",
+  "symptom": "capillary pressure drift",
+  "root_cause": "capillary blockage",
+  "part_required": "capillary",
+  "days_since_pm": 74,
+  "parts_changed_last_pm": [
+   "pump seal"
+  ]
+ },
+ {
+  "id": 11,
+  "instrument": "CAPILLARYS 3 TERA",
+  "symptom": "temperature alarm",
+  "root_cause": "peltier failure",
+  "part_required": "peltier module",
+  "days_since_pm": 71,
+  "parts_changed_last_pm": [
+   "six-way valve"
+  ]
+ },
+ {
+  "id": 12,
+  "instrument": "MINICAP",
+  "symptom": "liquid detection fault anolyte tank",
+  "root_cause": "six-way valve misadjusted after PM",
+  "part_required": "six-way valve",
+  "days_since_pm": 27,
+  "parts_changed_last_pm": [
+   "tubing set"
+  ]
+ },
+ {
+  "id": 13,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "buffer leak",
+  "root_cause": "tubing split",
+  "part_required": "tubing set",
+  "days_since_pm": 60,
+  "parts_changed_last_pm": [
+   "tubing set"
+  ]
+ },
+ {
+  "id": 14,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "temperature alarm",
+  "root_cause": "peltier failure",
+  "part_required": "peltier module",
+  "days_since_pm": 32,
+  "parts_changed_last_pm": [
+   "pump seal"
+  ]
+ },
+ {
+  "id": 15,
+  "instrument": "CAPILLARYS 3 TERA",
+  "symptom": "HbA1c QC out of range",
+  "root_cause": "reagent degradation",
+  "part_required": "reagent kit",
+  "days_since_pm": 74,
+  "parts_changed_last_pm": [
+   "capillary"
+  ]
+ },
+ {
+  "id": 16,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "detector noise high",
+  "root_cause": "lamp ageing",
+  "part_required": "detector lamp",
+  "days_since_pm": 58,
+  "parts_changed_last_pm": [
+   "capillary"
+  ]
+ },
+ {
+  "id": 17,
+  "instrument": "CAPILLARYS 3 TERA",
+  "symptom": "capillary pressure drift",
+  "root_cause": "capillary blockage",
+  "part_required": "capillary",
+  "days_since_pm": 66,
+  "parts_changed_last_pm": [
+   "tubing set"
+  ]
+ },
+ {
+  "id": 18,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "pump flow error",
+  "root_cause": "pump seal wear",
+  "part_required": "pump seal",
+  "days_since_pm": 20,
+  "parts_changed_last_pm": [
+   "tubing set"
+  ]
+ },
+ {
+  "id": 19,
+  "instrument": "CAPILLARYS 3 TERA",
+  "symptom": "buffer leak",
+  "root_cause": "tubing split",
+  "part_required": "tubing set",
+  "days_since_pm": 86,
+  "parts_changed_last_pm": [
+   "six-way valve"
+  ]
+ },
+ {
+  "id": 20,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "temperature alarm",
+  "root_cause": "peltier failure",
+  "part_required": "peltier module",
+  "days_since_pm": 89,
+  "parts_changed_last_pm": [
+   "capillary"
+  ]
+ },
+ {
+  "id": 21,
+  "instrument": "MINICAP",
+  "symptom": "detector noise high",
+  "root_cause": "lamp ageing",
+  "part_required": "detector lamp",
+  "days_since_pm": 59,
+  "parts_changed_last_pm": [
+   "six-way valve"
+  ]
+ },
+ {
+  "id": 22,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "capillary pressure drift",
+  "root_cause": "capillary blockage",
+  "part_required": "capillary",
+  "days_since_pm": 61,
+  "parts_changed_last_pm": [
+   "six-way valve"
+  ]
+ },
+ {
+  "id": 23,
+  "instrument": "MINICAP",
+  "symptom": "liquid detection fault anolyte tank",
+  "root_cause": "six-way valve misadjusted after PM",
+  "part_required": "six-way valve",
+  "days_since_pm": 90,
+  "parts_changed_last_pm": [
+   "capillary"
+  ]
+ },
+ {
+  "id": 24,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "detector noise high",
+  "root_cause": "lamp ageing",
+  "part_required": "detector lamp",
+  "days_since_pm": 50,
+  "parts_changed_last_pm": [
+   "capillary"
+  ]
+ },
+ {
+  "id": 25,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "liquid detection fault anolyte tank",
+  "root_cause": "six-way valve misadjusted after PM",
+  "part_required": "six-way valve",
+  "days_since_pm": 46,
+  "parts_changed_last_pm": [
+   "pump seal"
+  ]
+ },
+ {
+  "id": 26,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "capillary pressure drift",
+  "root_cause": "capillary blockage",
+  "part_required": "capillary",
+  "days_since_pm": 8,
+  "parts_changed_last_pm": [
+   "pump seal"
+  ]
+ },
+ {
+  "id": 27,
+  "instrument": "CAPILLARYS 3 TERA",
+  "symptom": "sample probe crash",
+  "root_cause": "probe bend",
+  "part_required": "sample probe",
+  "days_since_pm": 32,
+  "parts_changed_last_pm": [
+   "tubing set"
+  ]
+ },
+ {
+  "id": 28,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "buffer leak",
+  "root_cause": "tubing split",
+  "part_required": "tubing set",
+  "days_since_pm": 11,
+  "parts_changed_last_pm": [
+   "pump seal"
+  ]
+ },
+ {
+  "id": 29,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "detector noise high",
+  "root_cause": "lamp ageing",
+  "part_required": "detector lamp",
+  "days_since_pm": 71,
+  "parts_changed_last_pm": [
+   "capillary"
+  ]
+ },
+ {
+  "id": 30,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "pump flow error",
+  "root_cause": "pump seal wear",
+  "part_required": "pump seal",
+  "days_since_pm": 71,
+  "parts_changed_last_pm": [
+   "capillary"
+  ]
+ },
+ {
+  "id": 31,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "buffer leak",
+  "root_cause": "tubing split",
+  "part_required": "tubing set",
+  "days_since_pm": 88,
+  "parts_changed_last_pm": [
+   "tubing set"
+  ]
+ },
+ {
+  "id": 32,
+  "instrument": "CAPILLARYS 3 TERA",
+  "symptom": "HbA1c QC out of range",
+  "root_cause": "reagent degradation",
+  "part_required": "reagent kit",
+  "days_since_pm": 11,
+  "parts_changed_last_pm": [
+   "pump seal"
+  ]
+ },
+ {
+  "id": 33,
+  "instrument": "CAPILLARYS 3 TERA",
+  "symptom": "pump flow error",
+  "root_cause": "pump seal wear",
+  "part_required": "pump seal",
+  "days_since_pm": 85,
+  "parts_changed_last_pm": [
+   "pump seal"
+  ]
+ },
+ {
+  "id": 34,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "liquid detection fault anolyte tank",
+  "root_cause": "six-way valve misadjusted after PM",
+  "part_required": "six-way valve",
+  "days_since_pm": 76,
+  "parts_changed_last_pm": [
+   "pump seal"
+  ]
+ },
+ {
+  "id": 35,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "sample probe crash",
+  "root_cause": "probe bend",
+  "part_required": "sample probe",
+  "days_since_pm": 1,
+  "parts_changed_last_pm": [
+   "pump seal"
+  ]
+ },
+ {
+  "id": 36,
+  "instrument": "MINICAP",
+  "symptom": "buffer leak",
+  "root_cause": "tubing split",
+  "part_required": "tubing set",
+  "days_since_pm": 48,
+  "parts_changed_last_pm": [
+   "capillary"
+  ]
+ },
+ {
+  "id": 37,
+  "instrument": "MINICAP",
+  "symptom": "pump flow error",
+  "root_cause": "pump seal wear",
+  "part_required": "pump seal",
+  "days_since_pm": 66,
+  "parts_changed_last_pm": [
+   "six-way valve"
+  ]
+ },
+ {
+  "id": 38,
+  "instrument": "MINICAP",
+  "symptom": "detector noise high",
+  "root_cause": "lamp ageing",
+  "part_required": "detector lamp",
+  "days_since_pm": 72,
+  "parts_changed_last_pm": [
+   "tubing set"
+  ]
+ },
+ {
+  "id": 39,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "buffer leak",
+  "root_cause": "tubing split",
+  "part_required": "tubing set",
+  "days_since_pm": 51,
+  "parts_changed_last_pm": [
+   "six-way valve"
+  ]
+ },
+ {
+  "id": 40,
+  "instrument": "MINICAP",
+  "symptom": "detector noise high",
+  "root_cause": "lamp ageing",
+  "part_required": "detector lamp",
+  "days_since_pm": 52,
+  "parts_changed_last_pm": [
+   "six-way valve"
+  ]
+ },
+ {
+  "id": 41,
+  "instrument": "CAPILLARYS 3 TERA",
+  "symptom": "HbA1c QC out of range",
+  "root_cause": "reagent degradation",
+  "part_required": "reagent kit",
+  "days_since_pm": 27,
+  "parts_changed_last_pm": [
+   "tubing set"
+  ]
+ },
+ {
+  "id": 42,
+  "instrument": "CAPILLARYS 3 TERA",
+  "symptom": "pump flow error",
+  "root_cause": "pump seal wear",
+  "part_required": "pump seal",
+  "days_since_pm": 44,
+  "parts_changed_last_pm": [
+   "six-way valve"
+  ]
+ },
+ {
+  "id": 43,
+  "instrument": "CAPILLARYS 3 TERA",
+  "symptom": "capillary pressure drift",
+  "root_cause": "capillary blockage",
+  "part_required": "capillary",
+  "days_since_pm": 73,
+  "parts_changed_last_pm": [
+   "pump seal"
+  ]
+ },
+ {
+  "id": 44,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "capillary pressure drift",
+  "root_cause": "capillary blockage",
+  "part_required": "capillary",
+  "days_since_pm": 79,
+  "parts_changed_last_pm": [
+   "six-way valve"
+  ]
+ },
+ {
+  "id": 45,
+  "instrument": "CAPILLARYS 3 TERA",
+  "symptom": "capillary pressure drift",
+  "root_cause": "capillary blockage",
+  "part_required": "capillary",
+  "days_since_pm": 79,
+  "parts_changed_last_pm": [
+   "tubing set"
+  ]
+ },
+ {
+  "id": 46,
+  "instrument": "MINICAP",
+  "symptom": "pump flow error",
+  "root_cause": "pump seal wear",
+  "part_required": "pump seal",
+  "days_since_pm": 33,
+  "parts_changed_last_pm": [
+   "capillary"
+  ]
+ },
+ {
+  "id": 47,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "temperature alarm",
+  "root_cause": "peltier failure",
+  "part_required": "peltier module",
+  "days_since_pm": 16,
+  "parts_changed_last_pm": [
+   "six-way valve"
+  ]
+ },
+ {
+  "id": 48,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "detector noise high",
+  "root_cause": "lamp ageing",
+  "part_required": "detector lamp",
+  "days_since_pm": 62,
+  "parts_changed_last_pm": [
+   "tubing set"
+  ]
+ },
+ {
+  "id": 49,
+  "instrument": "CAPILLARYS 3 TERA",
+  "symptom": "sample probe crash",
+  "root_cause": "probe bend",
+  "part_required": "sample probe",
+  "days_since_pm": 19,
+  "parts_changed_last_pm": [
+   "six-way valve"
+  ]
+ }
+]
