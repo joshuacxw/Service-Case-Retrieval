@@ -1,0 +1,7 @@
+[
+  {"query": "liquid detection fault anode tank", "expected_part": "six-way valve"},
+  {"query": "capillary pressure drifting high", "expected_part": "capillary"},
+  {"query": "buffer leaking from fittings", "expected_part": "tubing set"},
+  {"query": "machine broken", "expected_part": null},
+  {"query": "centrifuge rotor imbalance vibration", "expected_part": null}
+]
