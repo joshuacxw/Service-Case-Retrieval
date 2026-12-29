@@ -3,5 +3,15 @@
   {"query": "capillary pressure drifting high", "expected_part": "capillary"},
   {"query": "buffer leaking from fittings", "expected_part": "tubing set"},
   {"query": "machine broken", "expected_part": null},
-  {"query": "centrifuge rotor imbalance vibration", "expected_part": null}
+  {"query": "detector signal noisy baseline unstable", "expected_part": "detector lamp"},
+  {"query": "pump not delivering correct flow rate", "expected_part": "pump seal"},
+  {"query": "temperature out of range alarm keeps triggering", "expected_part": "peltier module"},
+  {"query": "sample probe bent after crash", "expected_part": "sample probe"},
+  {"query": "HbA1c quality control failing", "expected_part": "reagent kit"},
+  {"query": "printer paper jam", "expected_part": null},
+  {"query": "wifi keeps dropping out", "expected_part": null},
+  {"query": "Noisy baseline across all capillaries", "expected_part": "acquisition cable"},
+  {"query": "Not working", "expected_part": null},
+  {"query": "centrifuge rotor imbalance vibration", "expected_part": null},
+  {"query": "CAPILLARYS 3 QC results transmitted from Phoresis but not appearing in Unity", "expected_part": "LIS/Middleware"}
 ]

@@ -1,7 +1,7 @@
 import json, chromadb
 from sentence_transformers import SentenceTransformer
 
-THRESHOLD = 1.0
+THRESHOLD = 1.35
 model = SentenceTransformer("all-MiniLM-L6-v2")
 col = chromadb.PersistentClient(path="chroma_db").get_collection("service_cases")
 queries = json.load(open("eval_queries.json"))
