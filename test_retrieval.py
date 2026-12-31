@@ -1,9 +1,9 @@
 import json
 import pytest
 
-def test_dataset_has_50_cases():
+def test_dataset_has_66_cases():
     data = json.load(open("data/service_reports.json"))
-    assert len(data) == 50
+    assert len(data) == 66
 
 def test_no_anolyte_term():
     text = open("data/service_reports.json").read()

@@ -548,5 +548,149 @@
   "parts_changed_last_pm": [
    "six-way valve"
   ]
+ },
+ {
+  "id": 50,
+  "instrument": "CAPILLARYS 3 TERA",
+  "symptom": "optical shutter sticky acquisition unstable",
+  "root_cause": "contaminated optical shutter",
+  "part_required": "optical shutter",
+  "days_since_pm": 30,
+  "parts_changed_last_pm": []
+ },
+ {
+  "id": 51,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "needle blocked no aspiration segment cups",
+  "root_cause": "blocked needle probe",
+  "part_required": "needle probe",
+  "days_since_pm": 30,
+  "parts_changed_last_pm": []
+ },
+ {
+  "id": 52,
+  "instrument": "CAPILLARYS 3 TERA",
+  "symptom": "cathode tank pressure cannot reach target",
+  "root_cause": "corroded air manifold",
+  "part_required": "air manifold",
+  "days_since_pm": 30,
+  "parts_changed_last_pm": []
+ },
+ {
+  "id": 53,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "wash filling error anode tank level sensing",
+  "root_cause": "contaminated capacitive sensor",
+  "part_required": "capacitive sensor",
+  "days_since_pm": 30,
+  "parts_changed_last_pm": []
+ },
+ {
+  "id": 54,
+  "instrument": "CAPILLARYS 3 TERA",
+  "symptom": "noisy curves optical signal low",
+  "root_cause": "dirty optical windows",
+  "part_required": "optical window",
+  "days_since_pm": 30,
+  "parts_changed_last_pm": []
+ },
+ {
+  "id": 55,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "flex container leak",
+  "root_cause": "worn flex container o-ring",
+  "part_required": "flex container o-ring",
+  "days_since_pm": 30,
+  "parts_changed_last_pm": []
+ },
+ {
+  "id": 56,
+  "instrument": "CAPILLARYS 3 TERA",
+  "symptom": "barcode reader not reading",
+  "root_cause": "barcode reader calibration drift",
+  "part_required": "barcode reader",
+  "days_since_pm": 30,
+  "parts_changed_last_pm": []
+ },
+ {
+  "id": 57,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "injection z-axis blocked broken capillary tips",
+  "root_cause": "damaged capillaries",
+  "part_required": "capillary",
+  "days_since_pm": 30,
+  "parts_changed_last_pm": []
+ },
+ {
+  "id": 58,
+  "instrument": "CAPILLARYS 3 TERA",
+  "symptom": "waste vacuum creation fails",
+  "root_cause": "faulty EV9 valve",
+  "part_required": "EV9 valve",
+  "days_since_pm": 30,
+  "parts_changed_last_pm": []
+ },
+ {
+  "id": 59,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "rack unloading retracting error",
+  "root_cause": "rack encoder gap misalignment",
+  "part_required": "rack encoder",
+  "days_since_pm": 30,
+  "parts_changed_last_pm": []
+ },
+ {
+  "id": 60,
+  "instrument": "CAPILLARYS 3 TERA",
+  "symptom": "segment cup loading stuck",
+  "root_cause": "bent cup holder parallelity",
+  "part_required": "segment cup holder",
+  "days_since_pm": 30,
+  "parts_changed_last_pm": []
+ },
+ {
+  "id": 61,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "startup fails boards missing",
+  "root_cause": "faulty motor board",
+  "part_required": "motor board",
+  "days_since_pm": 30,
+  "parts_changed_last_pm": []
+ },
+ {
+  "id": 62,
+  "instrument": "CAPILLARYS 3 TERA",
+  "symptom": "noisy baseline optical calibration error",
+  "root_cause": "faulty acquisition cable",
+  "part_required": "acquisition cable",
+  "days_since_pm": 30,
+  "parts_changed_last_pm": []
+ },
+ {
+  "id": 63,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "needle pokes hole through control tubes",
+  "root_cause": "needle in tubes calibration drift",
+  "part_required": "needle probe",
+  "days_since_pm": 30,
+  "parts_changed_last_pm": []
+ },
+ {
+  "id": 64,
+  "instrument": "CAPILLARYS 3 TERA",
+  "symptom": "electrical arc detected",
+  "root_cause": "anode tank leak inspection required",
+  "part_required": "anode tank",
+  "days_since_pm": 30,
+  "parts_changed_last_pm": []
+ },
+ {
+  "id": 65,
+  "instrument": "CAPILLARYS 3 OCTA",
+  "symptom": "rack loader seized y axis",
+  "root_cause": "rack y motor mechanical blockage",
+  "part_required": "rack y motor",
+  "days_since_pm": 30,
+  "parts_changed_last_pm": []
  }
 ]
