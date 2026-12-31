@@ -692,5 +692,30 @@
   "part_required": "rack y motor",
   "days_since_pm": 30,
   "parts_changed_last_pm": []
+ },
+ {
+  "id":66,
+  "instrument":"CAPILLARYS 3 TERA",
+  "symptom":"noisy baseline all capillaries signal unstable",
+  "root_cause":"faulty acquisition cable",
+  "part_required":"acquisition cable",
+  "days_since_pm":30,
+  "parts_changed_last_pm":[]
+ },
+ {
+  "id":67,"instrument":"CAPILLARYS 3 OCTA",
+  "symptom":"baseline noise every capillary optical acquisition poor",
+  "root_cause":"damaged acquisition cable connection",
+  "part_required":"acquisition cable",
+  "days_since_pm":30,
+  "parts_changed_last_pm":[]
+ },
+ {
+  "id":68,"instrument":"CAPILLARYS 3 TERA",
+  "symptom":"all capillary curves noisy detector baseline drift",
+  "root_cause":"acquisition cable fault",
+  "part_required":"acquisition cable",
+  "days_since_pm":30,
+  "parts_changed_last_pm":[]
  }
 ]
