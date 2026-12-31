@@ -1,0 +1,9 @@
+<input id="q" placeholder="Describe fault">
+<button onclick="go()">Search</button>
+<pre id="out"></pre>
+<script>
+async function go(){
+  const r = await fetch('/search?q=' + encodeURIComponent(q.value));
+  out.textContent = JSON.stringify(await r.json(), null, 2);
+}
+</script>
